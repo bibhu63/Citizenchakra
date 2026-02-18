@@ -1,0 +1,185 @@
+body{
+  margin: 0px;
+    font-family: "Lora", serif;
+    background: #f4f6fb;
+    color: #1a1a1a;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+}
+
+.logo span {
+  font-size: 20px;
+  font-weight: 600;
+  color: white; /* purple-blue like your image */
+}
+.image {
+    display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: white;
+}
+.image img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .image span {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+.navbar{
+    display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 50px;
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      min-height: 70px;
+}
+
+.navbar ul{
+        display: flex;
+      gap: 40px;
+      list-style: none;
+}
+.navbar a{
+  color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+}
+.navbar li{
+  float: left;
+}
+.navbar a:hover{
+  background-color: rgb(25, 25, 97);
+  color: wheat;
+}
+/* MAIN SEARCH WRAPPER */
+.search-box {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    border: 2px solid #ccc;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    gap: 10px;
+    justify-content: center;
+    margin: 50px;
+}
+
+/* LEFT ICON */
+.search-box .left-icon {
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* RIGHT ICON */
+.search-box .right-icon {
+    color: #ccc;
+    font-size: 18px;
+    margin-left: auto;
+}
+
+/* INPUT BOX */
+.search-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* FOCUS BLUE BORDER */
+.search-box:focus-within {
+    border-color: #0066ff;
+    border: solid;
+}
+.art:hover{
+border: #1a1a1a;
+}
+.gallery{
+   display: flex;
+    background: white;
+    border-radius: 6px;
+    padding: 8px;
+    gap: 10px;
+    align-items: center;
+}
+.gallery h4{
+  padding: 10px;
+  text-align: center;
+   width: 50%;
+  float: left;
+}
+#img1:hover{
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+  color: beige;
+}
+#img2:hover{
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+  color: beige;
+}
+#img3:hover{
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+  color: beige;
+}
+.gallery img{
+  width: 50%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+}
+aside{
+  width: 40%;
+  float: left;
+  padding: 20px;
+  flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+}
+article{
+  width: 50%;
+  float: left;
+  padding: 40px;
+  border-radius: 6px;
+}
+article img{
+  width: 100%;
+    border-radius: 4px;
+
+}
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #888;
+    font-size: 14px;
+}
+article .art:hover{
+border: #1a1a1a;
+}
+

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rights</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="image/CITIZEN CHAKRA.png" type="image/png">
+    <style type="text/css">
+        *{
+            text-decoration: none;
+            margin: 0px;
+    font-family: "Lora", serif;
+
+        }
+        main
+        {
+            padding-left: 30px;
+            padding-right: 30px;
+
+        }
+       .image {
+    display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: white;
+}
+.image img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .image span {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+.navbar{
+    display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 50px;
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      min-height: 70px;
+}
+
+.navbar ul{
+        display: flex;
+      gap: 40px;
+      list-style: none;
+}
+.navbar a{
+  color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+}
+.navbar li{
+  float: left;
+}
+.navbar a:hover{
+  background-color: rgb(25, 25, 97);
+  color: wheat;
+}
+         .heading {
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+             
+            margin-bottom: 20px;
+            padding: 40px;
+            border-radius:18px;
+            margin-top: 20px;
+        }
+        .heading h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 700;
+            color: white;
+        }
+        .heading p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: white;
+        }
+        .box{
+            display: flex;
+            gap: 5px;
+            margin-bottom: 30px;
+        }
+        .box1{
+            padding: 10px 20px;
+            background: white;
+            border-radius: 15px;
+            font-size: 14px;
+            cursor: pointer;
+            color: black;
+        }
+        .box1.active{
+            color: black;
+            background: #fc6565;
+        } 
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 20px;
+            margin-top: 20px;
+        }   
+        .content{
+             background:white;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 4px 16px rgba(0,0,0,0.5);
+            min-width: 230px;
+        }
+        .content h1{
+            padding-left: 8px;
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: black;
+        }
+         .content p{
+            font-size: 15px;
+            margin-bottom: 5px;
+            color: black;
+            padding-bottom: 5px;
+        }
+        .content h5{
+            font-size: 20px;
+            font-style: bold;
+            color: black;
+            margin: 5px;
+
+        }
+        .icon {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        }
+        .icon h1 {
+        margin: 0;
+        font-size: 24px;
+        }
+        .numm{
+            list-style: none;
+            padding: 0px;
+            padding-left: 30px;
+            counter-reset: step-counter;
+        }
+        .numm li{
+            counter-increment: step-counter;
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 5px;
+            line-height: 1.4;
+            color: #555;
+            font-size: 0.95rem;
+        }
+        .emer{
+            background: #ffecec;
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 35px;
+        }
+        .emer h1{
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .emer p{
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .em-grid{
+            display: flex;
+            width: 100%;
+            flex-direction: row;
+            gap: 20px;
+            flex-wrap: nowrap;
+            margin-bottom: 15px;
+        }
+        .subbox{
+            margin-top: 10px;
+            background: lavender;
+            flex: 1;
+            min-width: 0;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+            text-align: left;
+            height: 85px;
+        }
+        .subbox h2{
+            font-size: 18px;
+            margin-bottom: 3px;
+        }
+        .subbox p{
+            justify-content: left;
+            text-align: left;
+            font-size: 18px;
+        }
+        .footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #888;
+    font-size: 14px;
+}
+    </style>
+</head>
+<body>
+     <nav class="navbar">
+     </div>
+         <div class="image">
+            <img src="image/CITIZEN CHAKRA.png" alt="Logo">
+            <span>CitizenChakra</span>
+        </div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="reportissue.html">Report Issue</a></li>
+            <li><a href="article.html">Article</a></li>
+            <li><a href="your-rights.html">Civic rights</a></li>
+            
+        </ul>
+  </nav>
+  <main>
+      <div class="heading">
+        <h1>Civic Rights Education</h1>
+        <p>Know your rights. Use your voice.</p>
+    </div>
+    <div class="box">
+       <button class="box1 active"><a href="mypart.html">Your Rights</a></button>
+<button class="box1"><a href="howtoguide.html">How to guide</a></button>
+    </div>
+    </div>
+    <div class="cards-grid">
+            <div class="content">
+                <div class="icon">
+                <i class="fa-solid fa-file-lines" style="color:#fc6565; font-size:24px; margin-right:8px;"></i>
+                <h1>Right to Information</h1>
+                </div>
+                <p>Access government documents and public records within 10 days</p>
+                <h5>How to execute:</h5>
+                <div class="numm">
+                    <ol>
+                    <li> Submit the application form</li>
+                    <li> Pay nominal fee</li>
+                    <li> Receive response in 10 days</li>
+                </ol>
+            </div>
+            </div>
+            <div class="content">
+                <div class="icon">
+                <i class="fa-solid fa-hands" style="color:#007bff; font-size:24px;"></i>
+                <h1>Right to Public services</h1>
+                </div>
+                <p>Timely delivery of government services without discrimination</p>
+                <h5>How to execute:</h5>
+                <div class="numm">
+                    <ol>
+                    <li> Know services timelines</li>
+                    <li> File complaint if delayed</li>
+                    <li> Refer to a complaints commissioner</li>
+                </ol>
+                </div>
+            </div>
+            <div class="content">
+                <div class="icon">
+                <i class="fa-solid fa-clipboard-question" style="color:#28a745; font-size:24px;"></i>
+                <h1>Right to complaints</h1>
+                </div>
+                <p>File grievances against government officials or services</p>
+                <h5>How to execute:</h5>
+                <div class="numm">
+                    <ol>
+                    <li> Document the issue</li>
+                    <li> Submit to relevant authority</li>
+                    <li> Track complaint status</li>
+                </ol>
+            </div>
+            </div>
+            <div class="content">
+                <div class="icon">
+                <i class="fa-solid fa-users" style="color:#ffc107; font-size:24px;"></i>
+                <h1>Right to Participation</h1>
+                </div>
+                <p>Participate in local governance and decision-making</p>
+                <h5>How to execute:</h5>
+                <div class="numm">
+                    <ol>
+                    <li> Attend public hearings</li>
+                    <li> Submit suggestions</li>
+                    <li> Vote in local elections</li>
+                </ol>
+                </div>
+            </div>
+    </div>
+    <div class="emer">
+        <div style="display: flex; align-items: center; gap: 15px;">
+        <i class="fa-solid fa-phone-volume" style="font-size: 40px; color:#fc6565;"></i>
+        <div>
+            <h1 style="margin:0; font-size:22px;">Emergency contacts</h1>
+            <p style="margin:2px 0 0 0; font-size:14px;">Important numbers for government</p>
+        </div>        </div>
+        <div class="em-grid">
+            <div class="subbox">
+                <div class="icon">
+                <i class="fa-solid fa-truck-medical" style="color: #f56969;"></i>
+                <h2>Ambulance</h2>
+                </div>
+                <p style="color:#f56969; justify-content: center">102</p>
+            </div>
+            <div class="subbox">
+                <div class="icon">
+                <i class="fa-solid fa-fire-extinguisher" style="color:#ff5722; font-size:24px;"></i>
+                <h2>Fire Brigade</h2>
+                </div>
+                <p style="color: #ff5722;">101</p>
+            </div>
+            <div class="subbox">
+            <div class="icon">    
+ <i class="fa-solid fa-shield-halved" style="color:#007bff; font-size:24px;"></i>                
+                <h2>Police</h2>
+                </div>
+                <p style="color: #007bff;">100</p>
+            </div>
+        </div>
+    </div>
+    </main>
+    <footer>
+    <div class="footer"> 
+        &copy; 2025 CitizenChakra. All rights reserved.
+    </div>
+    </footer>
+</body>
+</html>

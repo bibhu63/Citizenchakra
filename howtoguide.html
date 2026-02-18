@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to guide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="image/CITIZEN CHAKRA.png" type="image/png">
+
+    <style type="text/css">
+        *{
+            text-decoration: none;
+            margin: 0px;
+    font-family: "Lora", serif;
+
+        }
+        body{
+            margin: 0px;
+        }
+        main{
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+        .image {
+    display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: white;
+}
+.image img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .image span {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+.navbar{
+    display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 50px;
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      min-height: 70px;
+}
+
+.navbar ul{
+        display: flex;
+      gap: 40px;
+      list-style: none;
+}
+.navbar a{
+  color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+}
+.navbar li{
+  float: left;
+}
+.navbar a:hover{
+  background-color: rgb(25, 25, 97);
+  color: wheat;
+}
+         .heading {
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+            margin-bottom: 20px;
+            padding: 40px;
+            border-radius:18px;
+            margin-top: 20px;
+        }
+        .heading h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 700;
+            color: white;
+        }
+        .heading p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: white;
+        }
+        .box{
+            display: flex;
+            gap: 5px;
+            margin-bottom: 30px;
+        }
+        .box1{
+            padding: 10px 20px;
+            background: white;
+            border-radius: 15px;
+            font-size: 14px;
+            cursor: pointer;
+            color: black;
+        }
+        .box1.active{
+            color: black;
+            background: #fc6565;
+        }
+        .container {
+            padding-top: 30px;
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 32px;
+    }
+        .boxx{
+            background-color: #fff;
+            border-radius: 16px;
+            padding: 32px 28px;
+            display: flex;
+            height: 300px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9);
+            flex-direction: column;
+        }
+        .boxx h3{
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        .card-icon {
+        font-size: 28px;
+        width: 60px;
+        height: 60px;
+        display: flex;;
+        align-items: center;
+        justify-content: center;
+        border-radius: 14px;
+        margin-bottom: 20px;
+        }
+        .card-icon.pink    { background: #fce7f3; color: #ec4899; }
+        .card-icon.yellow  { background: #fef9c3; color: #f59e0b; }
+        .card-icon.gray    { background: #f3f4f6; color: #6b7280; }
+        .footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #888;
+    font-size: 14px;
+}
+    </style>
+</head>
+<body>
+     <nav class="navbar">
+     </div>
+         <div class="image">
+            <img src="image/CITIZEN CHAKRA.png" alt="Logo">
+            <span>CitizenChakra</span>
+        </div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="reportissue.html">Report Issue</a></li>
+            <li><a href="article.html">Article</a></li>
+            <li><a href="your-rights.html">Civic rights</a></li>
+            
+        </ul>
+  </nav>
+  <main>
+    <div class="heading">
+        <h1>Civic Rights Education</h1>
+        <p>Know your rights. Use your voice.</p>
+    </div>
+    <button class="box1"><a href="your-rights.html">Your Rights</a></button>
+    <button class="box1 active"><a href="howtoguide.html">How to guide</a></button>
+    <div class="container">
+        <div class="boxx">
+            <div class="card-icon pink">
+            <i class="fas fa-file-alt"></i>
+          </div>
+        <h3>File a complaint</h3>
+        <ol>
+            <li>Identify the relevant department</li>
+            <li>Gather supporting documents</li>
+            <li>Submit through official portal</li>
+            <li>Note your complaint ID</li>
+            <li>Track status regularly</li>
+        </ol>
+    </div>
+    <div class="boxx">
+        <div class="card-icon yellow">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+        <h3>Avoid fraud</h3>
+        <ol>
+            <li>Verify official websites</li>
+            <li>Never pay bribes</li>
+            <li>Report suspicious activities</li>
+            <li>Use official channel only</li>
+            <li>Keep all receipts</li>
+        </ol>
+    </div>
+    <div class="boxx">
+        <div class="card-icon gray">
+            <i class="fas fa-building-columns"></i>
+          </div>
+        <h3>Access Services</h3>
+        <ol>
+            <li>Check eligibility criteria</li>
+            <li>Prepare required documents</li>
+            <li>Book appointment online</li>
+            <li>Visit during office hours</li>
+            <li>Follow up if delayed</li>
+        </ol>
+    </div>
+    </div>
+    </main>
+    <footer>
+    <div class="footer"> 
+        &copy; 2025 CitizenChakra. All rights reserved.
+    </div>
+    </footer>
+</body>
+</html>

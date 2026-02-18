@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lora", serif;
+
+    font-size:32pxpx;
+}
+
+body {
+    background: #fff7f7;
+}
+main {
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: flex-start;    /* vertical start (not fully middle) */
+  min-height: 100vh;
+  background: #fdeeee;       /* your light background color */
+  margin: 0;
+  padding-top: 40px;         /* space from top */
+}
+.image {
+    display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: white;
+}
+.image img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .image span {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+.navbar{
+    display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5px 50px;
+      background: linear-gradient(to right, rgb(67, 67, 202),rgb(121, 121, 253),rgb(137, 137, 179));
+
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      min-height: 70px;
+}
+
+.navbar ul{
+        display: flex;
+      gap: 40px;
+      list-style: none;
+}
+.navbar a{
+  color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+}
+.navbar li{
+  float: left;
+}
+.navbar a:hover{
+  background-color: rgb(25, 25, 97);
+  color: wheat;
+}
+
+header {
+    background: #bbb2ff; /* optional */
+    padding: 5px 5px;
+    margin:30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    
+    width:100%;
+  
+}
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: #7066ff;
+    text-decoration: none;
+}
+
+.top{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.nav-links a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: #9189ff;
+    font-weight: 500;
+}
+.container {
+  /*  max-width: 900px;*/
+    margin: 20px;
+    background: linear-gradient(to right, #5168ad, #0f39ae);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    color: beige;
+    width: 80%;
+  max-width: 1000px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* Labels */
+.label-title {
+    display: block;
+    margin: 20px 0 8px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Categories and selection cards */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.select-card {
+    padding: 25px;
+    border: 1.8px solid #dcdcdc;
+    border-radius: 12px;
+    background: #fff;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.select-card.small {
+    padding: 18px;
+}
+
+.select-card:hover {
+    background-color: rgb(15, 15, 90);
+    color: beige;
+}
+
+.select-card input[type="radio"] {
+    display: none;
+}
+
+.select-card input[type="radio"]:checked + span {
+    color: #7f57ff;
+    font-weight: 600;
+}
+
+/* Text Input */
+.text-input {
+    width: 100%;
+    padding: 14px;
+    border: 1.8px solid #dcdcdc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+.text-area {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    border: 1.8px solid #dcdcdc;
+    border-radius: 10px;
+    resize: vertical;
+    margin-bottom: 30px;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(27, 27, 119);
+    color: beige;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #888;
+    font-size: 14px;
+}
